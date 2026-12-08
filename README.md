@@ -1,8 +1,33 @@
-# personal-finance-tracker
+# Personal Finance Analytics
 
-This is a Python tool I built to track expenses and income. It works with simple text commands—no complex menus, just type and go.
+A Python-based application designed to track personal income and expenses, analyze financial activity, and generate visual insights through data visualization.
 
-### What it does
-- **Text-based Interface:** You interact with the program by typing your data directly into the command line.
-- **Data Logging:** Add your daily spendings or earnings easily.
-- **Automatic Charts:** Even though you enter data as text, it pops up visual charts at the end to show your progress.
+## Features
+
+- **Transaction Management:** Add and manage income and expense records.
+- **Data Storage:** Store and retrieve financial transactions using CSV files.
+- **Financial Summary:** Calculate total income, total expenses, net balance, and savings rate.
+- **Monthly & Yearly Analysis:** Analyze financial performance across different time periods.
+- **Expense Analysis:** Identify spending patterns and compare expenses by category.
+- **Data Visualization:** Generate charts using Matplotlib to explore financial trends and distributions.
+- **Data Validation:** Handle invalid inputs and missing or inconsistent data.
+
+## Sample Data
+
+The repository includes sample financial transactions for demonstration and testing purposes. All sample records are fictional.
+
+## Technologies Used
+
+- Python
+- Pandas
+- Matplotlib
+
+## Visualizations
+
+The application generates visual reports including:
+
+- Monthly Income vs Expenses
+- Monthly Net Balance
+- Expenses by Category
+- Income Distribution
+
