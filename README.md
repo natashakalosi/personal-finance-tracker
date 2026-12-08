@@ -14,8 +14,7 @@ A Python-based application designed to track personal income and expenses, analy
 
 ## Sample Data
 
-The repository includes sample financial transactions for demonstration and testing purposes. -> my_finances.csv
-All sample records are fictional.
+The repository includes sample financial transactions for demonstration and testing purposes. -> my_finances.csv                                                All sample records are fictional.
 
 ## Technologies Used
 
